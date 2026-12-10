@@ -220,3 +220,5 @@ __marimo__/
 # For sw_dev_tools Assignment 3
 *.pyc
 *.pyw
+
+/Assignment 3/settings.txt
