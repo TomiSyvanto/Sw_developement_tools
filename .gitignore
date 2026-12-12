@@ -222,3 +222,6 @@ __marimo__/
 *.pyw
 /Assignment 3/settings.txt
 
+!/Assignment 3/ENV/
+/Assignment 3/ENV/*
+!/Assignment 3/ENV/test.txt
