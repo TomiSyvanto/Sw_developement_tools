@@ -1,0 +1,2 @@
+Used ChatGPT to find information about urllib.request -module and urlopen -function.
+Learned: urlopen function sends a request to a webpage and returns the servers response.
